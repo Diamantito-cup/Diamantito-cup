@@ -1,5 +1,5 @@
 {
- "key": "deb40524",
+ "key": "d9b99825",
  "stars": 9,
  "contributions": 491,
  "repos": 4,
@@ -116,9 +116,13 @@
    {
     "c": 0,
     "day": 16,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 17,
     "today": true
    },
-   null,
    null,
    null
   ]
