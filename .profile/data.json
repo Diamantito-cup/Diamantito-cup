@@ -1,5 +1,5 @@
 {
- "key": "edb41f07",
+ "key": "531f1a0b",
  "stars": 9,
  "contributions": 549,
  "repos": 4,
@@ -121,9 +121,13 @@
    {
     "c": 4,
     "day": 31,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 1,
     "today": true
    },
-   null,
    null
   ]
  ],
